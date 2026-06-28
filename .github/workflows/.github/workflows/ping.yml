@@ -1,0 +1,11 @@
+name: Keep Bot Alive
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping bot
+        run: curl -s https://46acd150-92ba-4196-b9ff-a2aeb01226cf-00-2gctfx286ka0w.worf.replit.dev/ping
